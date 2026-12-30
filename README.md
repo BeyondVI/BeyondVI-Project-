@@ -156,8 +156,8 @@ Join our community to:
 
 🔗 Useful Links
 
-* BeyondVI Releases
-* BeyondVI Discord
+* BeyondVI [Releases](https://github.com/BeyondVI/BeyondVI-Project-/releases)
+* BeyondVI [Discord](https://discord.gg/cDh47BMZH)
 * [VISE](https://github.com/letilav0/VISE) GitHub Repository
 
 👨‍💻 Credits
