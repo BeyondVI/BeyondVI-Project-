@@ -15,7 +15,7 @@ Our goal is to make everyday decisions matter, creating a more immersive world w
 
 ## Current Add-ons
 
-### BeyondVI — Needs
+### BeyondVI — Hunger and Thirst 
 
 - Dynamic hunger and thirst system
 - Individual food and drink values
