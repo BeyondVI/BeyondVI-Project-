@@ -1,4 +1,4 @@
-# BeyondVI Project
+# BeyondVI Main
 
 **GO BEYOND VANILLA.**
 
