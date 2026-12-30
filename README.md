@@ -157,9 +157,8 @@ Join our community to:
 🔗 Useful Links
 
 * BeyondVI Releases
-* GitHub Issues
 * BeyondVI Discord
-* VISE GitHub Repository
+* [VISE](https://github.com/letilav0/VISE) GitHub Repository
 
 👨‍💻 Credits
 
