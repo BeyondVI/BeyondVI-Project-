@@ -2,6 +2,7 @@
 
 GO BEYOND VANILLA.
 
+[![Discord](https://img.shields.io/badge/Discord-Join%20BeyondVI-5865F2?logo=discord&logoColor=white)](https://discord.gg/cDh47BMZH)
 ⸻
 
 📖 About BeyondVI
