@@ -65,8 +65,8 @@ Future versions of BeyondVI will transition towards a modular architecture, allo
 | Needs | Implemented |
 | Addiction | Implemented |
 | Overdose | Implemented |
-| Modular add-on architecture | Planned |
-| BeyondVI Launcher | Planned |
+| Modular add-on architecture | Implemented |
+| BeyondVI Launcher | Implemented |
 | Additional immersion systems | Planned |
 
 ## Installation
