@@ -2,8 +2,8 @@
 
 **GO BEYOND VANILLA.**
 
-![Version](https://img.shields.io/badge/version-0.1.1-orange)
-![Status](https://img.shields.io/badge/status-Early%20Beta-yellow)
+![Version](https://img.shields.io/badge/version-1.0.0-orange)
+![Status](https://img.shields.io/badge/status-Release-yellow)
 ![Language](https://img.shields.io/badge/language-Luau-blue)
 ![Dependency](https://img.shields.io/badge/requires-VISE-green)
 
